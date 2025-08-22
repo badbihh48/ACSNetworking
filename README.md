@@ -200,3 +200,6 @@ requester.parameters = parameters;
 ## License
 
 ACSNetworking is released under the MIT license. See LICENSE for details.
+
+gh repo clone PHPOffice/PHPExcel
+git@github.com:PHPOffice/PHPExcel.git
